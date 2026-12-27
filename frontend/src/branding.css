@@ -1,0 +1,23 @@
+.brand-name {
+  font-size: 13px;
+  letter-spacing: -0.25px;
+  white-space: nowrap;
+}
+
+@media (max-width: 440px) {
+  .status,
+  .icon-btn {
+    display: none;
+  }
+}
+
+/* Let the preview follow the media aspect ratio instead of cropping its frame. */
+.preview { height: auto; min-height: 300px; max-height: 72vh; overflow: auto; }
+.preview video,
+.preview img { width: auto; height: auto; max-width: 100%; max-height: 72vh; object-fit: contain; }
+
+.confidence-control { display: grid; gap: 7px; margin: 14px 0 10px; color: #53655a; font-size: 11px; }
+.confidence-heading { display: flex; justify-content: space-between; align-items: center; }
+.confidence-heading b { color: #287653; font-variant-numeric: tabular-nums; }
+.confidence-control input { width: 100%; accent-color: #32815a; cursor: pointer; }
+.confidence-control small { color: #89968d; font-size: 10px; line-height: 1.4; }

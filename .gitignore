@@ -1,0 +1,35 @@
+# Python environments, caches, and generated artifacts
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Frontend generated dependencies/build output
+frontend/node_modules/
+frontend/dist/
+
+# Datasets, source media, and training outputs
+dataset/
+train/
+valid/
+test/
+sack_detection/
+runs/
+*.mp4
+*.avi
+*.mov
+*.webm
+*.zip
+
+# Local logs and editor files
+*.log
+.vscode/
+.idea/
+
+yolov8n.pt
