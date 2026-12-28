@@ -4,12 +4,14 @@ The app uses a **local YOLOv8 model trained only on the Gunny Bags dataset** lin
 
 Dataset: [Gunny Bags by bhavesh](https://universe.roboflow.com/bhavesh-cackk/gunny-bags-ggndq), version 1, 2,186 images, one bag class, CC BY 4.0.
 
-## 1. Download and extract the dataset
+## 1. Download and extract the project datasets
 
-On the Roboflow project page, choose **Download Dataset**, select **YOLOv8**, and download the ZIP. Extract it under:
+Download `smart-warehouse-project-data-v1.zip` from the public [Project data v1 release](https://github.com/Venkat666d/smart-warehouse-management/releases/tag/project-data-v1). Extract the archive into the project root, `D:\\sackBag.v1i.yolov8`. It restores the root `train/`, `valid/`, and `test/` folders and the exported sources under `sack_detection/`. The app itself can run using the bundled checkpoint without this archive; the data is needed for training and review.
+
+The trained model used by the app came from the Gunny Bags export at:
 
 ```text
-sack_detection/accurate_model/
+sack_detection/accurate_model/gunny bags.v1i.yolov8/
 ```
 
 The extracted tree must contain one YOLOv8 export with this structure:
@@ -25,7 +27,7 @@ sack_detection/accurate_model/<export-folder>/
   test/labels/
 ```
 
-Keep only this export beneath `accurate_model` so the training script cannot accidentally select an earlier dataset.
+The archive also includes `detection_ready/`, a normalized copy created by the training script. The script ignores that generated folder when selecting the source export. Source links and license information are in [DATASET_ATTRIBUTION.md](DATASET_ATTRIBUTION.md) and the dataset README files.
 
 ## 2. Train and evaluate this dataset
 
