@@ -47,6 +47,8 @@ Video inference runs detections on successive frames and associates boxes with a
 
 Training code, a review notebook, and a Colab notebook are in this repository. Download `smart-warehouse-project-data-v1.zip` from the public [Project data v1 release](https://github.com/Venkat666d/smart-warehouse-management/releases/tag/project-data-v1), then extract it into the project root while preserving its folders. The archive contains dataset files and their attribution/license records; it does not contain the downloaded sample videos.
 
+The completed `accurate-model-v1` run artifacts are included under `training_results/accurate-model-v1/`. Open `results.csv` to inspect epoch-by-epoch training and validation metrics, `threshold_benchmark.csv` for confidence/NMS evaluation, and the plots and validation previews for the corresponding visual evidence. The application checkpoint is also provided separately in `models/` for simpler inference setup.
+
 For detailed extraction, training, evaluation, and Colab steps, see [run.md](run.md). See [DATASET_ATTRIBUTION.md](DATASET_ATTRIBUTION.md) for dataset sources, license notes, and attribution guidance. Keep the included attribution files when sharing those datasets.
 
 ## Repository layout
@@ -56,6 +58,7 @@ backend/       FastAPI endpoints and Python dependencies
 frontend/      React + Vite interface
 models/        Trained YOLOv8 weights used by the application
 scripts/       Dataset preparation, training, and evaluation utilities
+training_results/ Completed run metrics, plots, and checkpoint files
 *.ipynb        Training/review notebooks for Jupyter and Google Colab
 DATASET_ATTRIBUTION.md  Dataset sources and license notes
 run.md         Detailed project paths and commands
